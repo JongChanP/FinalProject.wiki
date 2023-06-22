@@ -1,6 +1,6 @@
 # **My Project Code**
 
-* [01 상품 목록](https://github.com/TeamMyDaily/4most-Android/wiki/5.1.-%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C)
+* [01 상품 목록](https://github.com/JongChanP/FinalProject/wiki/01-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)
 * [02 상품 등록](https://github.com/TeamMyDaily/4most-Android/wiki/5.1.-%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C)
 * [03 상품 상세](https://github.com/TeamMyDaily/4most-Android/wiki/5.2.-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 * [04 상품 수정](https://github.com/TeamMyDaily/4most-Android/wiki/5.1.-%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C)
